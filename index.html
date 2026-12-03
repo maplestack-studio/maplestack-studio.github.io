@@ -24,10 +24,10 @@
       min-height: 100vh;
       margin: 0;
       padding-top: 100px; 
-      font-family: 'Space Mono', monospace; /* Modern Mono for body */
+      font-family: 'Space Mono', monospace; 
       cursor: url('cursor.png'), auto;
     }
-    /* This makes the cursor change on clickable items */
+    
     a, button, .nav-button, .math-card {
       cursor: url('cursor hover.png'), pointer;
     }
@@ -44,7 +44,7 @@
     }
 
     #live-clock {
-      font-family: 'VT323', monospace; /* Pixel font for the clock */
+      font-family: 'VT323', monospace; 
       font-size: 1.2rem;
     }
 
@@ -55,7 +55,7 @@
     }
 
     h1 {
-      font-family: 'VT323', monospace; /* Pixel font for the Title */
+      font-family: 'VT323', monospace; 
       font-size: 5rem;
       margin-bottom: 30px;
       text-transform: uppercase;
@@ -99,9 +99,9 @@
   position: fixed;
   bottom: 10px;
   right: 20px;
-  width: 120px; /* Adjust size as needed */
+  width: 120px; 
   z-index: 1000;
-  pointer-events: none; /* This ensures he doesn't block clicks on buttons */
+  pointer-events: none; 
 }
     .intro-box h3 {
       margin-top: 0;
@@ -110,7 +110,7 @@
       text-transform: uppercase;
     }
 
-    /* Allows the content to scroll if you have many boxes */
+    
     body {
       height: auto; 
       overflow-y: scroll;
@@ -133,21 +133,20 @@
   <h1>MapleStack Studio</h1>
 
   <div class="nav-container">
-    <a href="math.html" class="nav-button">Math</a>
+    <a href="math/math.html" class="nav-button">Math</a>
     <a href="sculpting.html" class="nav-button">Sculpting</a>
     <a href="projects.html" class="nav-button">Projects</a>
   </div>
 
   <div class="intro-box">
     <p>
-      Hi, my name is Priyal and I am a student at UMass Amherst double majoring in Pure Mathematics and Computational Physics. This is my website where I post my projects (complete and in-progress), math problem solutions and occasionally my attempts at trying to sculpt something that is not downright horrifying. My current interest are algebraic topology and I am styudying rings, fields and polytopes for the same. As for physics, I am focused on quantum computing with a priority to Clifford circuits and Pauli matrices.
+      Hi, my name is Priyal and I am a student at UMass Amherst getting a dual degree in Computational Mathematics and Physics. This is my website where I post my projects (complete and in-progress), papers or code that I write and occasionally my attempts at trying to sculpt something that is not downright horrifying. My current interest is Quantum Computing. Particularly, I am focused error correction and Clifford Circuits. I also love to short-circuit equipment which is why I create Printed Circuit Boards (till Raspberry Pi sponsors me).
     </p>
   </div>
 
   <script>
     function updateTime() {
       const now = new Date();
-      //Simplified time format: Month Day — Hour:Minute:Second
       const datePart = now.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
       const timePart = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true });
       document.getElementById('live-clock').innerHTML = `${datePart} — ${timePart}`;
@@ -160,9 +159,9 @@
     
 
     <div class="intro-box">
-      <h3>Support the Studio</h3>
-      <p>Your support helps keep the studio running. <strong>30% of all donations go directly to charity.</strong></p>
-      <a href="#" class="nav-button" style="display: inline-block; margin-top: 15px;">Donate via PayPal</a>
+      <h3>Support Doctors Without Borders</h3>
+      <p>Instead of donating to the studio, please consider giving to Médecins Sans Frontières (MSF). <strong>100% of your donation goes directly to the organization.</strong> Nothing passes through me or my accounts.</p>
+      <a href="https://doctorswithoutborders.org" target="_blank" rel="noopener noreferrer" class="nav-button msf-btn" style="display: inline-block; margin-top: 15px;">Donate on MSF.org</a>
     </div>
 
     <div class="intro-box">
